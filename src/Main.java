@@ -65,8 +65,4 @@ void main() {
     System.out.println(spojene);
 
     System.out.println("----------");
-
-
-
-
 }

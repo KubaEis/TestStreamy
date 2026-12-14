@@ -7,12 +7,12 @@ public class Movie {
         this.rating = rating;
     }
 
-    public String getNazev() {
+    public String getTitle() {
         return nazev;
     }
 
-    public void setNazev(String nazev) {
-        this.nazev = nazev;
+    public void setTitle(String title) {
+        this.nazev = title;
     }
 
     public double getRating() {
